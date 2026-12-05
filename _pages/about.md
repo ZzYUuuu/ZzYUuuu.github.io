@@ -17,11 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a Ph.D. candidate at the School of Computer Science and Technology, Anhui University, under the supervision of Prof. Yiwen Zhang. I have also been invited to serve as a reviewer for several international conferences and journals, including SIGIR, WWW and AAAI. My research primarily focuses on recommender systems, particularly collaborative filtering and generative recommendation: 
-
-1. **Collaborative Filtering**: Collaborative filtering leverages historical user-item interactions to discover collaborative relationships and infer user preferences. By employing advanced representation learning techniques, such as graph neural networks and contrastive learning, collaborative filtering methods can effectively capture complex interaction patterns and learn informative user and item representations, thereby improving recommendation accuracy.
-
-2. **Generative Recommendation**: Generative recommendation introduces a new paradigm for personalized recommendation by formulating recommendation tasks as generative processes. By leveraging techniques such as autoregressive modeling and large language models, these approaches capture user preferences and item dependencies to directly generate personalized recommendation results, offering greater flexibility in modeling complex user-item relationships.
+I am currently a Ph.D. candidate at the School of Computer Science and Technology, Anhui University, under the supervision of Prof. Yiwen Zhang. I have also been invited to serve as a reviewer for several international conferences and journals, including SIGIR, WWW and AAAI. My research primarily focuses on recommender systems, particularly representation learning, click-through prediction and generative recommendation.
 
 # 🔥 News
 - *2026.12*: &nbsp;🔥🔥 **One co-authored paper focusing on Intent Sequential Recommendation is accepted by the Forty-First AAAI Conference on Artificial Intelligence (AAAI’27).**
