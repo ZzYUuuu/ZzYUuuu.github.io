@@ -22,7 +22,7 @@ I am currently a Ph.D. candidate at the School of Computer Science and Technolog
 # 🔥 News
 - *2026.12*: &nbsp;🔥🔥 **One co-authored paper focusing on Intent Sequential Recommendation is accepted by the Forty-First AAAI Conference on Artificial Intelligence (AAAI’27).**
 - *2026.11*: &nbsp;🔥🔥 **One co-authored paper focusing on Multimodal Recommendation is accepted by the SIGKDD Conference on Knowledge Discovery and Data Mining (KDD’27).**
-- *2026.10*: &nbsp;🔥🔥 *I am selected for the 2026 China Association for Science and Technology Young Scientist Sponsorship Program (Doctoral Student Special Project).*
+- *2026.10*: &nbsp;🎉🎉 I am selected for the 2026 China Association for Science and Technology Young Scientist Sponsorship Program (Doctoral Student Special Project).
 - *2026.09*: &nbsp;🎉🎉 Winning China National Scholarship (Ranked 2nd in the School of Computer Science and Technology, Anhui University, 2026).
 - *2026.06*: &nbsp;🎉🎉 Winning Top 2% (21th) place in the preliminary round of the Tencent Advertising Algorithm Competition 2026.
 - *2026.05*: &nbsp;🎉🎉 One paper focusing on refining alignment and uniformity in CF is accepted by the SIGKDD Conference on Knowledge Discovery and Data Mining (KDD’26).
