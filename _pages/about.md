@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a Ph.D. candidate at the School of Computer Science and Technology, Anhui University, under the supervision of Prof. Yiwen Zhang. I have also been invited to serve as a reviewer for several international conferences and journals, including SIGIR, WWW and AAAI. My research primarily focuses on recommender systems, particularly representation learning, click-through prediction and generative recommendation.
+I am currently a Ph.D. candidate at the School of Computer Science and Technology, Anhui University, under the supervision of Prof. Yiwen Zhang. I have also been invited to serve as a reviewer for several international conferences and journals, including SIGIR, WWW and AAAI. My research primarily focuses on recommender systems, particularly representation learning, scalable ranking models and generative recommendation.
 
 # 🔥 News
 - *2026.12*: &nbsp;🔥🔥 **One co-authored paper focusing on Intent Sequential Recommendation is accepted by the Forty-First AAAI Conference on Artificial Intelligence (AAAI’27).**
